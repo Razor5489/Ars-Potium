@@ -57,7 +57,7 @@
   $('show-all').onclick = () => { savedOnly=false; $('show-all').setAttribute('aria-pressed','true');$('show-saved').setAttribute('aria-pressed','false');results(); };
   $('show-saved').onclick = () => { savedOnly=true; $('show-all').setAttribute('aria-pressed','false');$('show-saved').setAttribute('aria-pressed','true');results(); };
   const tabs = document.createElement('nav'); tabs.className = 'ribbon-tabs'; tabs.setAttribute('aria-label','Segnalibri dei capitoli');
-  const sections = [['Indice',2],['Fondamenti',4],['I',14],['II',18],['III',22],['IV',27],['V',31],['VI',36],['VII',42],['Appendici',46],['Ingredienti',51],['Lessico',55]];
+  const sections = data.sections;
   sections.forEach(([label,page],i) => {
     const b=document.createElement('button');b.textContent=label;b.title=title(page);b.setAttribute('aria-label',label+' · '+title(page));b.dataset.page=page;
     b.onclick=()=>goPage(page);tabs.append(b);
@@ -105,3 +105,4 @@
   if(Number.isInteger(saved)&&saved>0&&saved<count){selectedPage=saved;current=single?saved:Math.floor((saved+1)/2);}
   render();resize();
 })();
+

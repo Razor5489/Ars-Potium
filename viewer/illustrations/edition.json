@@ -1,0 +1,41 @@
+{
+  "volume": "Ars Potionum",
+  "tavole": 7,
+  "pagine_precedenti": 62,
+  "pagine_illustrate": 69,
+  "pagine_originali_integralmente_conservate": true,
+  "note_erbologia_verbatim": null,
+  "numerazione_stampata_originale_conservata": true,
+  "capitoli_e_segnalibri_ricalcolati": true,
+  "tavole_originali_in_stile_1890": true,
+  "assets": [
+    {
+      "anno": 1,
+      "didascalia": "Gli strumenti del pozionista"
+    },
+    {
+      "anno": 2,
+      "didascalia": "Calore e tempo"
+    },
+    {
+      "anno": 3,
+      "didascalia": "Lo studio delle essenze"
+    },
+    {
+      "anno": 4,
+      "didascalia": "Protezione e antidoti"
+    },
+    {
+      "anno": 5,
+      "didascalia": "Le preparazioni composte"
+    },
+    {
+      "anno": 6,
+      "didascalia": "Custodia e responsabilità"
+    },
+    {
+      "anno": 7,
+      "didascalia": "La disciplina avanzata"
+    }
+  ]
+}
