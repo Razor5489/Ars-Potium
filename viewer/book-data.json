@@ -82,7 +82,7 @@
       "folio": "Anno I"
     },
     {
-      "image": "illustrations/plate-I.svg?v=20261207-illustrated",
+      "image": "illustrations/plate-I.svg?v=20261207-engraved-b",
       "text": "ARS POTIONUM\nTAVOLA I\nGli strumenti del pozionista",
       "title": "Tavola I · Gli strumenti del pozionista",
       "folio": "Tav. I",
@@ -110,7 +110,7 @@
       "folio": "Anno II"
     },
     {
-      "image": "illustrations/plate-II.svg?v=20261207-illustrated",
+      "image": "illustrations/plate-II.svg?v=20261207-engraved-b",
       "text": "ARS POTIONUM\nTAVOLA II\nCalore e tempo",
       "title": "Tavola II · Calore e tempo",
       "folio": "Tav. II",
@@ -138,7 +138,7 @@
       "folio": "Anno III"
     },
     {
-      "image": "illustrations/plate-III.svg?v=20261207-illustrated",
+      "image": "illustrations/plate-III.svg?v=20261207-engraved-b",
       "text": "ARS POTIONUM\nTAVOLA III\nLo studio delle essenze",
       "title": "Tavola III · Lo studio delle essenze",
       "folio": "Tav. III",
@@ -171,7 +171,7 @@
       "folio": "Anno IV"
     },
     {
-      "image": "illustrations/plate-IV.svg?v=20261207-illustrated",
+      "image": "illustrations/plate-IV.svg?v=20261207-engraved-b",
       "text": "ARS POTIONUM\nTAVOLA IV\nProtezione e antidoti",
       "title": "Tavola IV · Protezione e antidoti",
       "folio": "Tav. IV",
@@ -202,7 +202,7 @@
       "folio": "Anno V"
     },
     {
-      "image": "illustrations/plate-V.svg?v=20261207-illustrated",
+      "image": "illustrations/plate-V.svg?v=20261207-engraved-b",
       "text": "ARS POTIONUM\nTAVOLA V\nLe preparazioni composte",
       "title": "Tavola V · Le preparazioni composte",
       "folio": "Tav. V",
@@ -235,7 +235,7 @@
       "folio": "Anno VI"
     },
     {
-      "image": "illustrations/plate-VI.svg?v=20261207-illustrated",
+      "image": "illustrations/plate-VI.svg?v=20261207-engraved-b",
       "text": "ARS POTIONUM\nTAVOLA VI\nCustodia e responsabilità",
       "title": "Tavola VI · Custodia e responsabilità",
       "folio": "Tav. VI",
@@ -273,7 +273,7 @@
       "folio": "Anno VII"
     },
     {
-      "image": "illustrations/plate-VII.svg?v=20261207-illustrated",
+      "image": "illustrations/plate-VII.svg?v=20261207-engraved-b",
       "text": "ARS POTIONUM\nTAVOLA VII\nLa disciplina avanzata",
       "title": "Tavola VII · La disciplina avanzata",
       "folio": "Tav. VII",
@@ -575,5 +575,7 @@
     ]
   ],
   "illustration_edition": "2026-12-07",
-  "illustration_count": 7
+  "illustration_count": 7,
+  "illustration_style": "Incisione a inchiostro bruno su pergamena · variante B",
+  "paper_color": "#f2e6c6"
 }
